@@ -23,7 +23,7 @@ fi
 # Commit GOOD baseline
 #cp -f app/calc.py app/calc.py
 git add app/calc.py tests/test_calc.py
-git commit -m "good: correct add implementation (baseline)"
+git commit -m "good: correct add implementation (baseline)" || true
 
 git tag -f good_baseline
 
@@ -31,7 +31,7 @@ git tag -f good_baseline
 cp -f app/calc_buggy.py app/calc.py
 
 git add app/calc.py
-git commit -m "bad: regression — add() subtracts"
+git commit -m "bad: regression — add() subtracts" || true
 
 echo "[ok] Created demo history: tag 'good_baseline' marks the good state; HEAD is bad."
 
