@@ -21,7 +21,7 @@ if [ -n "$(git status --porcelain)" ]; then
 fi
 
 # Commit GOOD baseline
-cp -f app/calc.py app/calc.py
+#cp -f app/calc.py app/calc.py
 git add app/calc.py tests/test_calc.py
 git commit -m "good: correct add implementation (baseline)"
 
